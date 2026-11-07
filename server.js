@@ -25,9 +25,9 @@ const MODEL_MAPPING = {
   'gpt-3.5-turbo': 'nemotron-3.5-rerank-8b',
   'gpt-4': 'z-ai/glm-5-3-flash',
   'gpt-4-turbo': 'z-ai/glm-5-3',
-  'gpt-4o': 'minimaxai/minimax-m3',
+  'gpt-4o': 'moonshotai/kimi-k3.1-pro',
   'claude-3-opus': 'moonshotai/kimi-k3',
-  'claude-3-sonnet': 'meta/llama-3.3-70b-instruct',
+  'claude-3-sonnet': 'meta/muse-glimmer-30b',
   'gemini-pro': 'deepseek-ai/deepseek-v4.1-flash' 
 };
 
