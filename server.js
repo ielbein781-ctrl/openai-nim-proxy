@@ -27,7 +27,7 @@ const MODEL_MAPPING = {
   'gpt-4-turbo': 'z-ai/glm-5-3',
   'gpt-4o': 'moonshotai/kimi-k3.1-pro',
   'claude-3-opus': 'moonshotai/kimi-k3',
-  'claude-3-sonnet': 'meta/muse-glimmer-30b',
+  'claude-3-sonnet': 'mistralai/Mistral Large 4',
   'gemini-pro': 'deepseek-ai/deepseek-v4.1-flash' 
 };
 
