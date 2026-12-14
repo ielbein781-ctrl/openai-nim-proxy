@@ -22,10 +22,10 @@ const ENABLE_THINKING_MODE = false; // Set to true to enable chat_template_kwarg
 
 // Model mapping (adjust based on available NIM models)
 const MODEL_MAPPING = {
-  'gpt-3.5-turbo': 'nemotron-3.5-rerank-8b',
-  'gpt-4': 'z-ai/glm-5-3-flash',
-  'gpt-4-turbo': 'z-ai/glm-5-3',
-  'gpt-4o': 'moonshotai/kimi-k3.1-pro',
+  'gpt-3.5-turbo': 'stepfun-ai/Step 5 Preview',
+  'gpt-4': 'moonshotai/kimi-k3.1-pro',
+  'gpt-4-turbo': 'z-ai/glm-5-3-flash',
+  'gpt-4o': 'minimaxai/minimax-m3.1-flash',
   'claude-3-opus': 'moonshotai/kimi-k3',
   'claude-3-sonnet': 'mistralai/Mistral Large 4',
   'gemini-pro': 'deepseek-ai/deepseek-v4.1-flash' 
